@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://94cube-sys.github.io/creator-profit-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/job-offer-comparison-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/small-business-margin-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/str-profit-tax-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/fba-unit-economics-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/capital-gains-tax-calculator/sitemap.xml
+Sitemap: https://94cube-sys.github.io/construction-wip-calculator/sitemap.xml
